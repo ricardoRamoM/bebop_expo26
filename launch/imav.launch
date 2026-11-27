@@ -1,0 +1,8 @@
+<launch>
+  <!-- Driver del Bebop 2 (tu bebop_node.launch, sin cambios) -->
+  <include file="$(find bebop_expo26)/launch/bebop_node.launch" />
+
+  <!-- FSM + vision + HUD en un solo nodo. required: si cae, se apaga todo -->
+  <node name="imav_fsm" pkg="bebop_expo26" type="imav_node.py"
+        output="screen" required="true" launch-prefix="bash -c 'sleep 5; $0 $@'" />
+</launch>

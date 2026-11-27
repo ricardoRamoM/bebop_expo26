@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>bebop_expo26</name>
+  <version>1.0.0</version>
+  <description>
+    Interfaz grafica y ejecutor de misiones autonomas para el Parrot Bebop 2
+    (ROS Noetic). Basado en el sistema desarrollado para el DJI Mini 3 Pro en IMAV 2026.
+  </description>
+
+  <maintainer email="rrm210104@gmail.com">Ricardo Ramos Morales</maintainer>
+
+  <!-- Sin licencia -->
+  <license>Proprietary</license>
+
+  <url type="repository">https://github.com/ricardoRamoM/bebop_expo26</url>
+  <url type="bugtracker">https://github.com/ricardoRamoM/bebop_expo26/issues</url>
+
+  <author email="rrm210104@gmail.com">Ricardo Ramos Morales</author>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <!-- Compilacion -->
+  <build_depend>geometry_msgs</build_depend>
+  <build_depend>rospy</build_depend>
+  <build_depend>sensor_msgs</build_depend>
+  <build_depend>std_msgs</build_depend>
+  <build_export_depend>geometry_msgs</build_export_depend>
+  <build_export_depend>rospy</build_export_depend>
+  <build_export_depend>sensor_msgs</build_export_depend>
+  <build_export_depend>std_msgs</build_export_depend>
+
+  <!-- Ejecucion -->
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>rospy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>cv_bridge</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <!-- Driver del Bebop (paquete de bebop_autonomy); lo usa bebop_node.launch -->
+  <exec_depend>bebop_driver</exec_depend>
+  <!-- OpenCV con ArUco no se declara aqui: se instala aparte (ver README) -->
+  <!-- Descomenta solo si algun .py hace "from bebop_msgs.msg import ..." -->
+  <!-- <exec_depend>bebop_msgs</exec_depend> -->
+
+  <export>
+  </export>
+</package>
