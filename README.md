@@ -35,8 +35,10 @@ En las pruebas en tierra, `wasd`, `r`/`f` y `z` mueven el dron, `t`/`g` mueven e
 
 - Abre una ventana con el video de la cámara del Bebop, un HUD con el estado del dron y una consola de comandos.
 - Ejecuta misiones definidas como listas de pasos (máquina de estados) que se lanzan con una tecla.
-- Detecta con visión clásica (sin redes neuronales): marcadores ArUco, cajas blancas, ventanas, barras de colores y bebés por firma de color.
+- Detecta con visión clásica (sin redes neuronales): marcadores ArUco, cajas (negra o blanca, según `MODO_CAJA`), ventanas, barras de colores y bebés por firma de color.
 - Controla el dron publicando en los topics de `bebop_autonomy` (`/bebop/cmd_vel`, `/bebop/takeoff`, `/bebop/land`).
+
+Para entender cómo fluye la información entre visión, misiones, movimiento e interfaz, consulta [docs/FLUJO.md](docs/FLUJO.md).
 
 ## Requisitos
 
@@ -200,7 +202,3 @@ Las velocidades, tiempos y umbrales de cada misión están como constantes al in
 Adaptado del sistema autónomo desarrollado para el DJI Mini 3 Pro en IMAV 2026. Usa [`bebop_autonomy`](https://github.com/AutonomyLab/bebop_autonomy) de AutonomyLab como driver.
 
 Autor: Ricardo Ramos Morales ([@ricardoRamoM](https://github.com/ricardoRamoM)).
-
-## Licencia
-
-Este repositorio no incluye ninguna licencia.

@@ -34,13 +34,13 @@
   <exec_depend>rospy</exec_depend>
   <exec_depend>sensor_msgs</exec_depend>
   <exec_depend>std_msgs</exec_depend>
-  <exec_depend>cv_bridge</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
   <exec_depend>python3-numpy</exec_depend>
   <!-- Driver del Bebop (paquete de bebop_autonomy); lo usa bebop_node.launch -->
   <exec_depend>bebop_driver</exec_depend>
   <!-- OpenCV con ArUco no se declara aqui: se instala aparte (ver README) -->
-  <!-- Descomenta solo si algun .py hace "from bebop_msgs.msg import ..." -->
-  <!-- <exec_depend>bebop_msgs</exec_depend> -->
+  <!-- Mensajes de estado del Bebop (los importa bebop_ros.py) -->
+  <exec_depend>bebop_msgs</exec_depend>
 
   <export>
   </export>
